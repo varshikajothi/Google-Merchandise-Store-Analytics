@@ -193,7 +193,7 @@ The project includes a **3-page interactive dashboard** built in Looker Studio.
 
 **Varshika J**
 
-MCA Student | Aspiring Data Analyst
+Aspiring Data Analyst
 
 GitHub: *https://github.com/varshikajothi*
 
